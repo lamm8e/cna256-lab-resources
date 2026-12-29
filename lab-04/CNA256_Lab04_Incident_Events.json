@@ -1,0 +1,40 @@
+{
+  "case": "CNA256-SAT-04",
+  "events": [
+    {
+      "id": "EV-101",
+      "host": "lab-ws-01",
+      "severity": "low",
+      "status": "closed",
+      "failed_logins": 0
+    },
+    {
+      "id": "EV-102",
+      "host": "lab-ws-02",
+      "severity": "medium",
+      "status": "open",
+      "failed_logins": 3
+    },
+    {
+      "id": "EV-103",
+      "host": "lab-ws-03",
+      "severity": "high",
+      "status": "open",
+      "failed_logins": 7
+    },
+    {
+      "id": "EV-104",
+      "host": "lab-ws-04",
+      "severity": "low",
+      "status": "open",
+      "failed_logins": 1
+    },
+    {
+      "id": "EV-105",
+      "host": "lab-ws-05",
+      "severity": "high",
+      "status": "closed",
+      "failed_logins": 2
+    }
+  ]
+}
